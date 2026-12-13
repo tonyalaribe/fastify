@@ -229,6 +229,9 @@ section.
   Fast sodium-based crypto for @mgcrea/fastify-session
 - [`@mgcrea/pino-pretty-compact`](https://github.com/mgcrea/pino-pretty-compact)
   A custom compact pino-base prettifier
+- [`@monoscopetech/fastify`](https://github.com/monoscope-tech/monoscope-js)
+  Request monitoring for Fastify on top of OpenTelemetry: captures request and
+  response payloads and errors per span for [Monoscope](https://monoscopehq.com).
 - [`@paymos/fastify`](https://paymos.io/docs/server-sdks)
   Fastify 5 plugin for [Paymos](https://paymos.io) custodial crypto payments
   and verified HMAC-SHA256 webhooks
